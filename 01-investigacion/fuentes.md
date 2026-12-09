@@ -1,3 +1,4 @@
+<img width="2085" height="1184" alt="abandono_1er_anio" src="https://github.com/user-attachments/assets/39bf70e9-82b9-40d1-9957-028b764d5df4" />
 # Fuentes de investigación (Perplexity)
 
 **Enlace compartido del hilo de Perplexity:** https://www.perplexity.ai/session/48baf41d-ea02-4bbc-860c-50f9a2651d2d
