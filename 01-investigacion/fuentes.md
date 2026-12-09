@@ -32,8 +32,31 @@ Son casos típicos de comunicación el maltrato, el abuso, el abandono, la viole
 Este es un resumen informativo y no reemplaza el asesoramiento legal ni el protocolo vigente de tu institución.
 
 ## Búsqueda 2
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:** ¿Cuáles son los principales factores de riesgo de abandono escolar durante el ingreso y la adaptación a 1.º año de secundaria, y qué señales de alerta tempranas permiten detectarlos a tiempo? graficar los factores de riesgo de abandono y señales de alerta
+- **Dato obtenido:** Armé un gráfico de tres columnas con los factores de riesgo, las señales de alerta y la respuesta del preceptor.
+
+El paso de primaria a secundaria es uno de los puntos más críticos para el abandono. Las señales de alerta se detectan con datos nominales de cada estudiante, como asistencia, rendimiento y sobreedad
+
+## Factores de riesgo
+
+- **Sobreedad y repitencia:** en Santa Fe la sobreedad afecta al 21% de los estudiantes secundarios, y llega al 28% en el sector estatal. El mismo informe describe un desgranamiento fuerte: la matrícula cae un 25% entre primer y último año en escuelas orientadas y un 54% en técnicas.
+- **Bajo desempeño en materias clave:** Lengua y Matemática, y también la fluidez lectora. [scioteca.caf]
+- **Bajo clima educativo del hogar.**
+- **Materias adeudadas o desaprobadas.**
+- **Nivel socioeconómico y nivel educativo del padre, madre o tutor.** 
+- **Bajo sentido de pertenencia a la escuela.**
+- **Factores escolares:** los estudios que recogen la voz de los propios estudiantes en Argentina también les dan peso.
+
+## Señales de alerta temprana
+
+- **Inasistencias:** el alto nivel de inasistencias es un factor central asociado a la interrupción de trayectorias. El SATAE de Buenos Aires mide el ausentismo acumulado por bimestre.
+- **Bajo rendimiento y caída de calificaciones.**
+- **Problemas de comportamiento.** 
+- **Sanciones o escolaridad protegida por disciplina:** en Mendoza, un alto porcentaje de los estudiantes en riesgo había pasado por esta situación.
+
+Las señales de aislamiento, las llegadas tarde y los cambios bruscos de conducta, que incluí en el gráfico, son indicadores de observación cotidiana. No salen de las fuentes citadas.
+
+La columna de acción del preceptor retoma las funciones del reglamento de Misiones y el deber de comunicar de la Ley 26.061 que vimos antes.
 
 ## Búsqueda 3
 - **Pregunta que hice:**
