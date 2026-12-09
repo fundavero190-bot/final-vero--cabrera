@@ -57,6 +57,7 @@ El paso de primaria a secundaria es uno de los puntos más críticos para el aba
 Las señales de aislamiento, las llegadas tarde y los cambios bruscos de conducta, que incluí en el gráfico, son indicadores de observación cotidiana. No salen de las fuentes citadas.
 
 La columna de acción del preceptor retoma las funciones del reglamento de Misiones y el deber de comunicar de la Ley 26.061 que vimos antes.
+<img width="2085" height="1184" alt="abandono_1er_anio" src="https://github.com/user-attachments/assets/eaa32587-f69f-44bd-82a6-1dcbc3d4692c" />
 
 ## Búsqueda 3
 - **Pregunta que hice:**
