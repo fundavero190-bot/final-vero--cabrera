@@ -9,11 +9,9 @@
 - **Dato obtenido:** El preceptor no tiene en esas normas una lista propia de "responsabilidades por la obligatoriedad". Sus deberes salen de tres fuentes: el deber general de la escuela con la obligatoriedad (Ley 26.206), el deber de comunicar vulneraciones de derechos (Ley 26.061) y las funciones concretas del reglamento del Consejo General de Educación de Misiones.
 
 ## Ley 26.206: obligatoriedad
-
 El artículo 16 fija que la obligatoriedad escolar va desde los 5 años hasta el fin de la Educación Secundaria. Esa obligación recae sobre el Estado y la institución, no sobre el preceptor en particular. El preceptor la hace efectiva con tareas de seguimiento diario. El artículo 126 reconoce además el derecho de los alumnos a una educación integral e igualitaria, con igualdad de oportunidades. 
 
 ## Reglamento de Misiones: funciones del preceptor
-
 La fuente que encontré sobre el Reglamento (art. 67, "Obligaciones del Preceptor") es un blog que resume la norma. No es el texto oficial, así que conviene contrastarlo con el documento del Consejo General de Educación. Según ese resumen, el preceptor debe: 
 - Registrar las inasistencias y anotarlas en las libretas.
 - Recoger información diaria de los estudiantes y compartirla con los docentes.
@@ -27,7 +25,6 @@ La fuente que encontré sobre el Reglamento (art. 67, "Obligaciones del Precepto
 Estas tareas son el sostén práctico de las trayectorias escolares. El control de asistencia y la entrevista por faltas frecuentes permiten detectar a tiempo el riesgo de abandono.
 
 ## Cuándo derivar
-
 - **Dentro de la escuela:** ante inasistencias reiteradas, indisciplina o novedades relevantes, el preceptor informa a la dirección y a los docentes. Según el reglamento, también reporta la indisciplina "de inmediato". Equipos de orientación o gabinete psicopedagógico, donde existan, son el siguiente paso interno. No pude confirmar su regulación específica en Misiones. 
 - **Fuera de la escuela:** el artículo 30 de la Ley 26.061 obliga a los miembros de los establecimientos educativos a comunicar cualquier vulneración de derechos de niñas, niños o adolescentes que conozcan. La comunicación va a la autoridad administrativa local de protección de derechos, y omitirla implica responsabilidad. 
 Son casos típicos de comunicación el maltrato, el abuso, el abandono, la violencia, el trabajo infantil o una ausencia prolongada sin explicación. En la práctica, el preceptor suele elevar el caso a la dirección, que formaliza la comunicación. Aun así, el deber del artículo 30 alcanza a cada integrante de la escuela que tenga conocimiento del hecho. Un criterio prudente es no esperar a que la dirección actúe si hay riesgo evidente.
