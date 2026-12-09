@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/La-preceptoria-como-sosten-de-las-trayectorias-en-1-ano-niokneylhfdzb7m
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
