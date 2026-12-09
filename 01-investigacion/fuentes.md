@@ -1,4 +1,3 @@
-<img width="2085" height="1184" alt="abandono_1er_anio" src="https://github.com/user-attachments/assets/39bf70e9-82b9-40d1-9957-028b764d5df4" />
 # Fuentes de investigación (Perplexity)
 
 **Enlace compartido del hilo de Perplexity:** https://www.perplexity.ai/session/48baf41d-ea02-4bbc-860c-50f9a2651d2d
@@ -59,7 +58,37 @@ Las señales de aislamiento, las llegadas tarde y los cambios bruscos de conduct
 
 La columna de acción del preceptor retoma las funciones del reglamento de Misiones y el deber de comunicar de la Ley 26.061 que vimos antes.
 <img width="2085" height="1184" alt="abandono_1er_anio" src="https://github.com/user-attachments/assets/eaa32587-f69f-44bd-82a6-1dcbc3d4692c" />
-
 ## Búsqueda 3
-- **Pregunta que hice:**
-- **Dato obtenido:**
+- **Pregunta que hice:** ¿De qué manera articular tutorías entre pares, talleres de organización del estudio y comunicación con las familias para acompañar el ingreso a 1.º año, elaborando un plan de 3 acciones (con responsable y plazo en cada acción) y una idea para comunicarlo a las familias?
+- **Dato obtenido:** Las tres acciones se encadenan: los tutores pares sostienen el vínculo, el taller da herramientas concretas y la comunicación con las familias cierra el circuito. Los plazos suponen un inicio de clases en febrero o marzo de 2027, y los responsables son una propuesta que podés ajustar a tu escuela.
+
+## Plan de 3 acciones
+
+| Acción | Qué se hace | Responsable | Plazo |
+|---|---|---|---|
+| 1. Tutorías entre pares | Cada estudiante de 1.º tiene un tutor de años superiores. El tutor lo guía en la adaptación y en el uso de la agenda. Hay un encuentro semanal corto y una ronda de seguimiento cada 15 días. | Preceptor, con un docente tutor o referente del equipo de orientación | Selección y capacitación de tutores en diciembre y febrero. Funcionamiento desde la primera semana de clases hasta junio. |
+| 2. Taller de organización del estudio | Armado de carpetas, horario semanal, agenda de pruebas y registro de notas por materia. Se trabajan técnicas de estudio básicas. | Docentes de Lengua o Matemática, con apoyo del preceptor | Tres encuentros: semanas 1, 3 y 6 de clases. Repaso en el segundo bimestre. |
+| 3. Comunicación con las familias | Reunión inicial, aviso de inasistencias y devolución de lo observado en el primer bimestre. | Preceptor y dirección | Reunión en la primera semana. Contacto en cuanto un alumno acumula faltas y devolución al cierre del primer bimestre. |
+
+## Cómo se articulan
+
+- El preceptor usa el registro de asistencia y las notas del primer bimestre para decidir qué alumnos necesitan más acompañamiento de su tutor.
+- Los tutores pares cuentan al preceptor, sin juzgar, qué dificultades concretas aparecen. Esas dificultades definen los temas de los talleres.
+- Las familias reciben información sobre ambas acciones y saben a quién llamar.
+- Si una familia no responde o hay indicios de vulneración de derechos, se deriva según vimos antes, a la dirección y al equipo de orientación, o a la autoridad de protección de derechos.
+
+## Fundamento
+
+Las experiencias de tutoría entre pares asignan tutores de años superiores a los ingresantes para ayudarlos a adaptarse. En un caso de escuela técnica, esos tutores enseñaban habilidades como el uso de la agenda. En Buenos Aires, los materiales de articulación incluyen colaborar en el armado de carpetas, el horario semanal, la agenda de pruebas y el registro de notas. Una experiencia señala que los tutores también se benefician de esta tarea.
+
+Un informe sobre un dispositivo de tutoría en Buenos Aires advierte un límite. Los tutores contaban con apenas una hora semanal para entrevistas individuales y otra para trabajar con el curso, y eso limitaba el seguimiento personalizado. Por eso conviene reservar horas protegidas para esta tarea.
+
+## Idea para comunicarlo a las familias
+
+Proponé un **"Pasaporte de 1.º año"**, una tarjeta o cuadernillo breve que se entrega en la reunión inicial. Incluye:
+- el nombre del tutor par de su hijo o hija y los días de encuentro;
+- las fechas de los tres talleres;
+- el contacto del preceptor y los horarios para llamar o escribir;
+- tres consejos simples para acompañar en casa: revisar la agenda, ordenar la mochila la noche anterior y avisar la ausencia el mismo día.
+
+Cada fecha cumplida se sella en el pasaporte, y la familia ve el avance de forma visual. Se puede enviar también como mensaje corto por el grupo de WhatsApp del curso.
